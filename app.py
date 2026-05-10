@@ -1,19 +1,19 @@
-tasks = []
+ulohy = []
 while True:
-    print("1. Add task")
-    print("2. View tasks")
-    print("3. Exit")
-    choice = input("Choose option: ")
+    print("1. Pridaj ulohu")
+    print("2. Ukaz ulohy")
+    print("3. Ukoncit")
+    choice = input("Vyber moznost: ")
     if choice == "1":
-        task = input("Enter task: ")
-        tasks.append(task)
-        print("Task added.")
+        uloha = input("Vloz ulohu: ")
+        ulohy.append(uloha)
+        print("Uloha pridana.")
     elif choice == "2":
-        print("Your tasks:")
-        for task in tasks:
-            print(task)
+        print("Tvoje ulohy:")
+        for uloha in ulohy:
+            print(uloha)
     elif choice == "3":
-        print("Goodbye!")
+        print("Dovidenia!")
         break
     else:
-        print("Invalid choice.")
+        print("Nespravny vyber.")
